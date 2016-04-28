@@ -6,4 +6,4 @@ Project Presentations:
 
 Individual Presentations:
 * [Aleksandra's Presentation on Brain-Machine Interfaces](https://docs.google.com/a/yale.edu/presentation/d/12gQkHriW21H-2dzyd8sgi1csgsWXpXX6HnDIS8et6OE/edit?usp=sharing)
-*Aileen's Presentation
+* Aileen's Presentation
